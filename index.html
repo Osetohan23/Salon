@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buzz Cutz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="container topbar">
+        <div class="brand">
+          <span class="logo"></span>
+          <span>Buzz <span class="accent">Cutz</span></span>
+        </div>
+        <button id="menu-toggle">☰</button>
+        <nav>
+          <ul id="nav-list">
+            <li><a href="#home" data-scroll>Home</a></li>
+            <li><a href="#services" data-scroll>Services</a></li>
+            <li><a href="#pricing" data-scroll>Pricing</a></li>
+            <li><a href="#testimonials" data-scroll>Testimonials</a></li>
+            <li><a href="#about" data-scroll>About</a></li>
+            <li><a href="#contact" data-scroll>Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container center">
+        <h6 class="muted">Opening hours: 10:00AM-06:00PM</h6>
+        <h1>Welcome to <span class="accent">Buzz Cutz</span></h1>
+        <p class="lead">
+          Your one-stop destination for grooming, spa, and style.
+        </p>
+        <div class="cta">
+          <button class="btn" data-scroll-to="#contact">
+            Book Appointment
+          </button>
+          <a href="#services" class="btn secondary" data-scroll>Our Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="container">
+        <div class="section-title">Our Services</div>
+
+        <div class="grid grid-3">
+          <div class="card">
+            <img
+              src="IMAGES/image of a professional baber providing haircut service.jpg"
+              alt="Professional barber providing haircut service"
+            />
+            <div class="card-body">
+              <h3>Barbing & Styling</h3>
+              <p class="muted">Clean fades & professional haircuts.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="IMAGES/manicure and pedicure service.jpg"
+              alt="Manicure and pedicure services"
+            />
+            <div class="card-body">
+              <h3>Manicure & Pedicure</h3>
+              <p class="muted">Premium hand & foot care.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="IMAGES/spa and suana images.jpg"
+              alt="Relaxing spa and sauna facility"
+            />
+            <div class="card-body">
+              <h3>Spa & Sauna</h3>
+              <p class="muted">Relax and unwind.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing">
+      <div class="container">
+        <div class="section-title">Pricing</div>
+
+        <div class="grid grid-3">
+          <div class="price">
+            <h4>Basic Cut</h4>
+            <p class="muted">Short and simple</p>
+            <p class="amt">₦2,500</p>
+          </div>
+
+          <div class="price">
+            <h4>Deluxe Cut</h4>
+            <p class="muted">Wash + styling</p>
+            <p class="amt">₦4,500</p>
+          </div>
+
+          <div class="price">
+            <h4>Spa Package</h4>
+            <p class="muted">Facial + Sauna</p>
+            <p class="amt">₦8,000</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+      <div class="container">
+        <div class="section-title">Clients Love Us</div>
+        <div class="grid grid-3">
+          <div class="quote">“Best salon experience.” — Efuaosa</div>
+          <div class="quote">“Amazing hair install!” — Chisom</div>
+          <div class="quote">“Professional barbers!” — Tunde</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
+        <div class="section-title">About Us</div>
+        <p class="muted">
+          At Buzz Cutz, we provide the perfect blend of luxury grooming.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-title">Book Appointment</div>
+
+        <form id="appointment-form">
+          <label for="name">Name</label>
+          <input
+            id="name"
+            type="text"
+            name="name"
+            title="Full name"
+            placeholder="Your full name"
+            required
+          />
+
+          <label for="email">Email</label>
+          <input
+            id="email"
+            type="email"
+            name="email"
+            title="Email address"
+            placeholder="you@example.com"
+            required
+          />
+
+          <label for="phone">Phone Number</label>
+          <input
+            id="phone"
+            type="text"
+            name="phone"
+            title="Phone number"
+            placeholder="+234 000 000 0000"
+            required
+          />
+
+          <label for="date">Preferred Date</label>
+          <input
+            id="date"
+            type="date"
+            name="date"
+            title="Preferred appointment date"
+            placeholder="YYYY-MM-DD"
+            required
+          />
+
+          <label for="service">Service</label>
+          <select id="service" name="service" title="Select a service">
+            <option value="barbing">Barbing & Styling</option>
+            <option value="manicure">Manicure</option>
+            <option value="spa">Spa</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            title="Additional details"
+            placeholder="Any preference or notes"
+          ></textarea>
+
+          <button type="submit" class="btn">Submit</button>
+        </form>
+
+        <div id="form-feedback"></div>
+
+        <h4>Contact Info</h4>
+        <p>📍 Buzz cutz complex, Ajah, Lagos</p>
+        <p>📞 +234 811 182 359 33</p>
+        <p>📧 info@buzzcutz.com</p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2025 Buzz Cutz. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
